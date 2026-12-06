@@ -1,0 +1,72 @@
+{
+  "title": "Consultoría Política y Social",
+  "content": {
+    "version": 2,
+    "block": {
+      "blockName": "core/group",
+      "attrs": {
+        "layout": {
+          "type": "default"
+        }
+      },
+      "innerBlocks": [
+        {
+          "blockName": "core/heading",
+          "attrs": {
+            "level": 1
+          },
+          "innerHTML": "<h1>Consultoría Política y Social</h1>",
+          "innerBlocks": []
+        },
+        {
+          "blockName": "core/paragraph",
+          "attrs": {},
+          "innerHTML": "<p>Conocé cómo una consultoría profesional puede ayudarte a construir una imagen pública sólida y tomar decisiones estratégicas con confianza.</p>",
+          "innerBlocks": []
+        },
+        {
+          "blockName": "core/separator",
+          "attrs": {},
+          "innerBlocks": []
+        },
+        {
+          "blockName": "uag/faq",
+          "attrs": {
+            "faqItems": [
+              {
+                "question": "¿Cuánto tiempo se necesita para ver resultados en una campaña política o proyecto social?",
+                "answer": "El tiempo varía según la magnitud y los objetivos. Desde asesorías puntuales para una fase concreta hasta el acompañamiento durante campañas completas de varios meses. Lo importante es establecer metas claras desde el inicio."
+              },
+              {
+                "question": "¿Mi proyecto social es demasiado pequeño o mi partido nuevo para necesitar consultoría?",
+                "answer": "¡Para nada! La consultoría es fundamental en cualquier etapa. Incluso los proyectos pequeños o las formaciones emergentes se benefician enormemente de una estrategia profesional para optimizar recursos y maximizar su impacto."
+              },
+              {
+                "question": "¿Cómo me ayuda la consultoría a conectar mejor con mi audiencia o votantes?",
+                "answer": "A través de un análisis profundo de tu público, el desarrollo de mensajes clave, la selección de los canales adecuados y la capacitación en comunicación efectiva. Te ayudamos a construir una narrativa que resuene y genere engagement."
+              }
+            ]
+          },
+          "innerBlocks": []
+        },
+        {
+          "blockName": "core/separator",
+          "attrs": {},
+          "innerBlocks": []
+        },
+        {
+          "blockName": "core/paragraph",
+          "attrs": {
+            "style": {
+              "typography": {
+                "fontSize": "18px"
+              }
+            }
+          },
+          "innerHTML": "<strong>¿Listo para impulsar tu proyecto político o social? Contanos tus objetivos y te ayudamos a diseñar tu estrategia ganadora.</strong>",
+          "innerBlocks": []
+        }
+      ]
+    }
+  }
+}
